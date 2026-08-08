@@ -1,6 +1,6 @@
 # Rahul Gautham Putcha  
 **Senior Software Engineer (Cloud & Edge AI Platforms)**  
-AWS & Azure Certified | Ex-Intel | MS CS @ NJIT  
+AWS & Azure Certified and Professional | Ex-Intel | MS CS @ NJIT'2021
 
 ---
 
@@ -13,20 +13,29 @@ Proven ability to transform real-time and batch data into actionable insights. C
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Skills (and reference links to the works + experience)
 
 ### Programming Languages
-Python, TypeScript/JavaScript, Java, C/C++, SQL, Bash  
+Python, TypeScript/JavaScript, Java, C/C++, C#, SQL, Bash  
 
 ### Web & Application Development
 React, Next.js, Node.js, Express.js, Spring Boot, PHP, HTML, CSS, jQuery  
 Micro-Frontends (Webpack Module Federation), REST APIs, GraphQL  
 
 ### Cloud & DevOps
-AWS (S3, EC2, RDS, Lambda, CloudWatch, IAM), Microsoft Azure (App Services, Functions), Docker, Kubernetes, Helm, Jenkins, Git, GitHub, GitHub Actions, CI/CD Pipelines, Terraform, Nginx  
+Docker, Kubernetes, Nginx,   
+Jenkins, Git, GitHub, GitHub Actions, CI/CD Pipelines,
+AWS (S3, EC2, RDS, Lambda, CloudWatch, IAM), Microsoft Azure (App Services, Functions),
+Helm, Terraform
 
 ### Data Engineering & AI
-Apache Spark, Kafka, Airflow, Hadoop, Flink, ETL/ELT Pipelines, Data Lakes, Data Warehousing, PostgreSQL, MySQL, MongoDB, Redis, NumPy, Pandas, Scikit-learn, PyTorch, LangChain, LangGraph, Vector DB (FAISS), OpenAI APIs  
+MySQL, PostgreSQL, MongoDB, Redis,
+LangChain, LangGraph,
+Retrieval Augmented Generation (RAG), Vector DB, Pinecone, Weviate, pgvector
+Kafka, Apache Spark, Airflow, ETL/ELT Pipelines,  Hadoop, Flink, 
+Data Lakes,
+Data Warehousing, BigQuery, Snowflake
+NumPy, Pandas, Scikit-learn, PyTorch, OpenAI APIs, OpenCV 
 
 ### Testing, Monitoring & Tools
 Cypress, Jest, React Testing Library, Webpack, Babel, Prometheus, Grafana, ELK Stack, Observability & Logging, Jira, Confluence, Agile/Scrum  
@@ -90,10 +99,11 @@ New Jersey Institute of Technology (NJIT), 2021
 ---
 
 ## 🤝 Connect
+- Competitive coding: https://leetcode.com/u/rahul-putcha/
+- Personal Website: https://www.rahulgputcha.com  
 - LinkedIn: *https://www.linkedin.com/in/rahul-putcha*  
 - GitHub: https://github.com/RPG-coder  
 - Email (for Product Marketing & Jobs only): rahulgputcha@gmail.com
-- Personal Website: https://www.rahulgputcha.com  
 
 ---
 
