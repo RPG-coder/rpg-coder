@@ -30,7 +30,7 @@ Helm, Terraform
 
 ### Data Engineering & AI
 MySQL, PostgreSQL, MongoDB, Redis,
-LangChain, LangGraph,
+[LangChain](https://github.com/RPG-coder/agentic-todo), [LangGraph](https://github.com/RPG-coder/agentic-todo),
 Retrieval Augmented Generation (RAG), Vector DB, Pinecone, Weviate, pgvector
 Kafka, Apache Spark, Airflow, ETL/ELT Pipelines,  Hadoop, Flink, 
 Data Lakes,
