@@ -16,25 +16,25 @@ Proven ability to transform real-time and batch data into actionable insights. C
 ## 🛠️ Technical Skills (and reference links to the works + experience)
 
 ### Programming Languages
-Python, TypeScript/JavaScript, Java, C/C++, C#, SQL, Bash  
+[Python](https://github.com/RPG-coder/patient-doctor-matching.git), TypeScript/JavaScript, Java, C/C++, C#, SQL, Bash  
 
 ### Web & Application Development
 React, Next.js, Node.js, Express.js, Spring Boot, PHP, HTML, CSS, jQuery  
 Micro-Frontends (Webpack Module Federation), REST APIs, GraphQL  
 
 ### Cloud & DevOps
-Docker, Kubernetes, Nginx,   
+[Docker](https://github.com/RPG-coder/patient-doctor-matching.git), Kubernetes, Nginx,   
 Jenkins, Git, GitHub, GitHub Actions, CI/CD Pipelines,
 AWS (S3, EC2, RDS, Lambda, CloudWatch, IAM), Microsoft Azure (App Services, Functions),
 Helm, Terraform
 
 ### Data Engineering & AI
-MySQL, PostgreSQL, MongoDB, Redis,
+[MySQL](https://github.com/RPG-coder/patient-doctor-matching.git), PostgreSQL, MongoDB, Redis,
 [LangChain](https://github.com/RPG-coder/agentic-todo), [LangGraph](https://github.com/RPG-coder/agentic-todo),
 Retrieval Augmented Generation (RAG), Vector DB, Pinecone, Weviate, pgvector
-Kafka, Apache Spark, Airflow, ETL/ELT Pipelines,  Hadoop, Flink, 
+Kafka, Apache Spark, [Airflow](https://github.com/RPG-coder/patient-doctor-matching.git), [ETL/ELT Pipelines](https://github.com/RPG-coder/patient-doctor-matching.git),  Hadoop, Flink, 
 Data Lakes,
-Data Warehousing, BigQuery, Snowflake
+[Data Warehousing](https://github.com/RPG-coder/patient-doctor-matching.git), [DuckDB](https://github.com/RPG-coder/patient-doctor-matching.git), BigQuery, Snowflake
 NumPy, Pandas, Scikit-learn, PyTorch, OpenAI APIs, OpenCV 
 
 ### Testing, Monitoring & Tools
